@@ -6,15 +6,15 @@ Seven open-source skills for AI coding agents, published to the [skills.sh](http
 
 | Skill | What it does | Install |
 |---|---|---|
-| **regex-master** | Build, explain, test, and optimize regexes; detects ReDoS; covers JS/Python/PCRE/Go/Rust flavors | `npx skills add <owner>/agent-skills@regex-master` |
-| **dns-doctor** | One-command DNS sweep: NS, CNAME chains, TTL, propagation, SPF/DKIM/DMARC email auth | `npx skills add <owner>/agent-skills@dns-doctor` |
-| **cron-doctor** | Debug cron jobs and systemd timers: syntax, PATH failures, DST traps, overlaps | `npx skills add <owner>/agent-skills@cron-doctor` |
-| **git-bisect** | Automate regression hunting with `git bisect run` + scriptable test contract | `npx skills add <owner>/agent-skills@git-bisect` |
-| **a11y-audit** | WCAG 2.2 AA audit with manual checklist and axe-core rule mapping | `npx skills add <owner>/agent-skills@a11y-audit` |
-| **color-palette** | Build and validate accessible color palettes; runnable WCAG contrast checker | `npx skills add <owner>/agent-skills@color-palette` |
-| **spanish-content** | Native-quality Spanish copy: LatAm/Spain variants, tú/usted/voseo, localization | `npx skills add <owner>/agent-skills@spanish-content` |
+| **regex-master** | Build, explain, test, and optimize regexes; detects ReDoS; covers JS/Python/PCRE/Go/Rust flavors | `npx skills add anapepitotuins71-boop/agent-skills@regex-master` |
+| **dns-doctor** | One-command DNS sweep: NS, CNAME chains, TTL, propagation, SPF/DKIM/DMARC email auth | `npx skills add anapepitotuins71-boop/agent-skills@dns-doctor` |
+| **cron-doctor** | Debug cron jobs and systemd timers: syntax, PATH failures, DST traps, overlaps | `npx skills add anapepitotuins71-boop/agent-skills@cron-doctor` |
+| **git-bisect** | Automate regression hunting with `git bisect run` + scriptable test contract | `npx skills add anapepitotuins71-boop/agent-skills@git-bisect` |
+| **a11y-audit** | WCAG 2.2 AA audit with manual checklist and axe-core rule mapping | `npx skills add anapepitotuins71-boop/agent-skills@a11y-audit` |
+| **color-palette** | Build and validate accessible color palettes; runnable WCAG contrast checker | `npx skills add anapepitotuins71-boop/agent-skills@color-palette` |
+| **spanish-content** | Native-quality Spanish copy: LatAm/Spain variants, tú/usted/voseo, localization | `npx skills add anapepitotuins71-boop/agent-skills@spanish-content` |
 
-> Replace `<owner>` with this repo's owner once published.
+> Published at [github.com/anapepitotuins71-boop/agent-skills](https://github.com/anapepitotuins71-boop/agent-skills).
 
 ## Layout
 
